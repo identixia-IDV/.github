@@ -80,3 +80,6 @@ Contact the team with the countries, document types, platforms, and capabilities
   <p><a href="https://identixia.com"><img src="https://api.iconify.design/lucide/globe.svg?color=%230F9F95" width="18" height="18" alt="" /> Website</a> · <a href="https://docs.identixia.com"><img src="https://api.iconify.design/lucide/book-open.svg?color=%230F9F95" width="18" height="18" alt="" /> Documentation</a> · <a href="https://playground.identixia.com/"><img src="https://api.iconify.design/lucide/circle-play.svg?color=%230F9F95" width="18" height="18" alt="" /> Playground</a> · <a href="https://wa.me/17018854218"><img src="https://api.iconify.design/lucide/message-circle.svg?color=%230F9F95" width="18" height="18" alt="" /> WhatsApp</a> · <a href="https://t.me/identixia"><img src="https://api.iconify.design/lucide/send.svg?color=%230F9F95" width="18" height="18" alt="" /> Telegram</a></p>
 </div>
 
+## Face recognition and liveness detection samples
+
+Browse the [Identixia Face SDK samples](https://github.com/identixia-IDV/identixia-face-samples) for Android, iOS, Flutter, React Native, WebAssembly, desktop, and server. [Download project bundles](https://github.com/identixia-IDV/identixia-face-samples/releases).
