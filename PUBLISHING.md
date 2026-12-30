@@ -2,9 +2,9 @@
 
 ## Publish the organization profile
 
-1. Create or open the **public** repository `identixia-IDV/.github`.
-2. Upload the contents of this directory to its default branch, using `main` for shared policy links. Do not upload the enclosing `repositories` directory.
-3. Confirm `profile/README.md` exists. Logo and brand mark images load directly from the public `identixia-IDV/identixia-assets` repository on `main`; confirm both images are accessible. If the `.github` branch is not `main`, update shared policy links accordingly.
+1. Update the organization overview in `profile/README.md`. The root README describes this repository.
+2. Check each guide against the [published page index](https://docs.identixia.com/llms.txt). Confirm that repositories and release assets are accessible while signed out.
+3. Keep the logo in `profile/assets/identixia.png`. Check its raw URL when the default branch changes.
 4. Open the organization's Overview page while signed out. Check the logo, tables, calls to action, and platform links on desktop and mobile.
 5. Verify each linked product repository is public and contains a usable release or sample. Remove links to unpublished products until they are ready.
 
@@ -20,7 +20,7 @@ Set these in GitHub; adding this document does not change account settings.
 - **Description:** Face recognition, liveness detection, ID document OCR, and self-hosted identity verification SDKs for mobile, desktop, and server applications.
 - **Website:** https://identixia.com
 - **Public email:** contact@identixia.com
-- **Avatar:** use `identixia-assets/brand/mark.png`. GitHub controls its browser favicon; a profile README cannot replace it.
+- **Avatar:** use the approved Identixia brand mark. GitHub controls its browser favicon; a profile README cannot replace it.
 - **.github repository description:** Identixia identity verification and biometric AI: product guides, SDK integrations, documentation, and support.
 - **.github repository website:** https://identixia.com
 
@@ -28,12 +28,12 @@ Set these in GitHub; adding this document does not change account settings.
 
 Pin public, maintained repositories with complete setup instructions, demos, and downloadable runtimes. A balanced six-repository starting selection is:
 
-1. `FaceRecognition-LivenessDetection-Android`
-2. `FaceRecognition-LivenessDetection-iOS`
-3. `FaceRecognition-LivenessDetection-Docker`
-4. `FaceLivenessDetection-Docker`
-5. `ID-Document-Recognition-Liveness-Detection-Docker`
-6. `ID-Document-Recognition-Liveness-Detection-Flutter`
+1. `identixia-face-samples`
+2. `identixia-face-android`
+3. `identixia-face-apple`
+4. `identixia-face-web`
+5. `identixia-face-flutter`
+6. `identixia-facesdk-python`
 
 Review this selection as customer demand and published products change.
 
@@ -63,7 +63,4 @@ The profile uses descriptive headings, readable product explanations, searchable
 
 ## Content provenance and link review
 
-Product copy is based on this workspace's product READMEs and GitBook sources, especially `guides/choose-a-product.md`, `documentation/idv/README.md`, and the face liveness Docker sample. Contact details come from the shared documentation contact include. Brand images reference `identixia-assets/brand/logo.png` and `identixia-assets/brand/mark.png` directly; no duplicate brand assets are stored here. Decorative icons use the Lucide set through Iconify, matching the existing product README convention. Icons have empty alt text because adjacent text supplies their meaning; the profile remains readable if the icon service is unavailable.
-
-Product repository names were checked against local customer repository folders. Public availability of the organization, website, and all deep links must still be checked at publication; the web lookup during preparation could not retrieve the organization or company homepage.
-
+Check the [live documentation](https://docs.identixia.com/) and [sample releases](https://github.com/identixia-IDV/identixia-face-samples/releases) before changing feature or version claims. The logo comes from the Identixia documentation assets. Section icons use Lucide through Iconify. Keep the headings readable without the images.

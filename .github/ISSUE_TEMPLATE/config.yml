@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Integration support and evaluation licenses
-    url: https://docs.identixia.com/guides/contact-us
+    url: https://docs.identixia.com/document-sdk-samples-and-support/contact-us
     about: Contact Identixia for product selection, licensing, and integration assistance.
   - name: Documentation
     url: https://docs.identixia.com
