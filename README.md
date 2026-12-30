@@ -1,3 +1,10 @@
+# Identixia Face SDK and Identity Verification
+
+Identixia organization profile, Face SDK repositories, sample applications, and developer resources for biometric identity verification.
+
+<!-- identixia-sample-links -->
+See the [Identixia Face SDK sample apps](https://github.com/identixia-IDV/identixia-face-samples) for platform examples and [release downloads](https://github.com/identixia-IDV/identixia-face-samples/releases).
+
 <p align="center"><a href="https://identixia.com"><img src="https://raw.githubusercontent.com/identixia-IDV/identixia-assets/main/brand/logo.png" alt="Identixia" width="280" /></a></p>
 
 # <img src="https://api.iconify.design/lucide/building-2.svg?color=%230F9F95" width="28" height="28" alt="" /> Identixia GitHub organization profile
